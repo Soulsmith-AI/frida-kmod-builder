@@ -1,0 +1,13 @@
+{
+  "version": "17.32.3",
+  "core": {
+    "repository": "https://github.com/frida/frida-core.git",
+    "upstream_commit": "034648a90833f90cb12b5e6309b5e16be959a510",
+    "commit": "034648a90833f90cb12b5e6309b5e16be959a510"
+  },
+  "server": {
+    "url": "https://github.com/frida/frida/releases/download/17.32.3/frida-server-17.32.3-android-arm64.xz",
+    "sha256": "fb362c48723f378352b6610b0f3df7ba8ae8350a162535b5941fe23e6bc1c8f5",
+    "binary_sha256": "9cc616a2683b051b59974f387046b0610d912d8ae6b0dd96a86fdc6b36d21255"
+  }
+}
